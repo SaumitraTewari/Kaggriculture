@@ -1,0 +1,840 @@
+[['PICKUP', 'WHEAT', 8]] for day 1 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2]] for day 1 and hour 1
+FOR 1 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 1 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['WEST']] for day 1 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['NORTH']] for day 1 and hour 4
+FOR 1 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['SOUTH']] for day 1 and hour 5
+[['NORTH'], ['NORTH'], ['WATER'], ['COLLECT_FERTILIZER']] for day 1 and hour 6
+[['FEED'], ['FEED'], ['SOUTH'], ['WEST']] for day 1 and hour 7
+FOR 1 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 1 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['CARE'], ['WEST'], ['NORTH']] for day 1 and hour 8
+[['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST']] for day 1 and hour 9
+[['SOUTH'], ['NORTH'], ['WEST'], ['PLANT', 'WHEAT']] for day 1 and hour 10
+[['NORTH'], ['PLANT', 'WHEAT'], ['PLANT', 'WHEAT'], ['WATER']] for day 1 and hour 11
+[['NORTH'], ['WATER'], ['WATER'], ['SOUTH']] for day 1 and hour 12
+[['SOUTH'], ['WEST'], ['WEST'], ['NORTH']] for day 1 and hour 13
+[['SOUTH'], ['PLANT', 'WHEAT'], ['PLANT', 'WHEAT'], ['NORTH']] for day 1 and hour 14
+[['WEST'], ['WATER'], ['WATER'], ['NORTH']] for day 1 and hour 15
+[['EAST'], ['WEST'], ['NORTH'], ['SOUTH']] for day 1 and hour 16
+[['COLLECT_FERTILIZER'], ['PLANT', 'WHEAT'], ['PLANT', 'WHEAT'], ['PLANT', 'WHEAT']] for day 1 and hour 17
+[['NORTH'], ['WATER'], ['WATER'], ['WATER']] for day 1 and hour 18
+[['WEST'], ['NORTH'], ['WEST'], ['WEST']] for day 1 and hour 19
+[['NORTH'], ['PLANT', 'TOMATO'], ['PLANT', 'MELON'], ['WEST']] for day 1 and hour 20
+[['NORTH'], ['SOUTH'], ['NORTH'], ['NORTH']] for day 1 and hour 21
+[['NORTH'], ['SOUTH'], ['PLANT', 'MELON'], ['PLANT', 'MELON']] for day 1 and hour 22
+[['WEST'], ['WEST'], ['NORTH'], ['SOUTH']] for day 1 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 2 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1]] for day 2 and hour 1
+FOR 2 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 2 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 2 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['WEST']] for day 2 and hour 4
+FOR 2 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WEST'], ['HARVEST'], ['NORTH']] for day 2 and hour 5
+[['NORTH'], ['NORTH'], ['NORTH'], ['WATER']] for day 2 and hour 6
+[['FEED'], ['FEED'], ['HARVEST'], ['NORTH']] for day 2 and hour 7
+FOR 2 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 2 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['CARE'], ['NORTH'], ['WATER']] for day 2 and hour 8
+[['NORTH'], ['NORTH'], ['NORTH'], ['WEST']] for day 2 and hour 9
+[['NORTH'], ['WATER'], ['WATER'], ['WATER']] for day 2 and hour 10
+[['EAST'], ['NORTH'], ['WEST'], ['NORTH']] for day 2 and hour 11
+[['HARVEST'], ['WATER'], ['WATER'], ['WATER']] for day 2 and hour 12
+[['NORTH'], ['HARVEST'], ['WEST'], ['SOUTH']] for day 2 and hour 13
+[['HARVEST'], ['WEST'], ['WATER'], ['SOUTH']] for day 2 and hour 14
+[['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 2 and hour 15
+[['WEST'], ['WATER'], ['WATER'], ['COLLECT_FERTILIZER']] for day 2 and hour 16
+[['HARVEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 2 and hour 17
+[['SOUTH'], ['WATER'], ['WATER'], ['COLLECT_FERTILIZER']] for day 2 and hour 18
+[['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH']] for day 2 and hour 19
+[['EAST'], ['EAST'], ['PASS'], ['EAST']] for day 2 and hour 20
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['PASS'], ['PASS']] for day 2 and hour 21
+[['SOUTH'], ['NORTH'], ['PASS'], ['NORTH']] for day 2 and hour 22
+[['SOUTH'], ['EAST'], ['PASS'], ['PASS']] for day 2 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 3 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4]] for day 3 and hour 1
+FOR 3 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 3 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['WEST']] for day 3 and hour 3
+[['FEED'], ['WEST'], ['NORTH'], ['WEST']] for day 3 and hour 4
+FOR 3 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 3 and 5 for 3, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['FEED'], ['WEST'], ['CARE']] for day 3 and hour 5
+FOR 3 and 6 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['NORTH'], ['CARE'], ['SOUTH'], ['WEST']] for day 3 and hour 6
+[['NORTH'], ['WEST'], ['WEST'], ['WATER']] for day 3 and hour 7
+[['FEED'], ['WATER'], ['WATER'], ['HARVEST']] for day 3 and hour 8
+FOR 3 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['HARVEST'], ['WEST'], ['WEST']] for day 3 and hour 9
+[['WEST'], ['WEST'], ['WATER'], ['WATER']] for day 3 and hour 10
+[['WATER'], ['HARVEST'], ['SOUTH'], ['NORTH']] for day 3 and hour 11
+[['HARVEST'], ['SOUTH'], ['NORTH'], ['EAST']] for day 3 and hour 12
+[['SOUTH'], ['NORTH'], ['EAST'], ['NORTH']] for day 3 and hour 13
+[['SOUTH'], ['NORTH'], ['EAST'], ['EAST']] for day 3 and hour 14
+[['WEST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER']] for day 3 and hour 15
+[['HARVEST'], ['WATER'], ['NORTH'], ['SOUTH']] for day 3 and hour 16
+[['NORTH'], ['SOUTH'], ['SOUTH'], ['WEST']] for day 3 and hour 17
+[['NORTH'], ['SOUTH'], ['SOUTH'], ['PASS']] for day 3 and hour 18
+[['NORTH'], ['EAST'], ['EAST'], ['NORTH']] for day 3 and hour 19
+[['HARVEST'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['WEST']] for day 3 and hour 20
+[['SOUTH'], ['PLANT', 'MELON'], ['NORTH'], ['PASS']] for day 3 and hour 21
+[['SOUTH'], ['EAST'], ['PASS'], ['PASS']] for day 3 and hour 22
+[['SOUTH'], ['COLLECT_FERTILIZER'], ['PASS'], ['NORTH']] for day 3 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 4 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 4 and hour 1
+FOR 4 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 4 and hour 2
+[['NORTH'], ['WEST'], ['NORTH'], ['NORTH']] for day 4 and hour 3
+[['WEST'], ['HARVEST'], ['PLANT', 'MELON'], ['WEST']] for day 4 and hour 4
+[['FEED'], ['FEED'], ['WATER'], ['WATER']] for day 4 and hour 5
+FOR 4 and 6 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+FOR 4 and 6 for 1, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['CARE'], ['NORTH'], ['NORTH']] for day 4 and hour 6
+[['NORTH'], ['NORTH'], ['PLANT', 'MELON'], ['WEST']] for day 4 and hour 7
+[['FEED'], ['NORTH'], ['WATER'], ['EAST']] for day 4 and hour 8
+FOR 4 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+FOR 4 and 9 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['CARE'], ['CARE'], ['NORTH'], ['WEST']] for day 4 and hour 9
+[['NORTH'], ['NORTH'], ['SOUTH'], ['SOUTH']] for day 4 and hour 10
+[['WATER'], ['WATER'], ['NORTH'], ['NORTH']] for day 4 and hour 11
+[['HARVEST'], ['WEST'], ['SOUTH'], ['SOUTH']] for day 4 and hour 12
+[['WEST'], ['WATER'], ['WEST'], ['COLLECT_FERTILIZER']] for day 4 and hour 13
+[['HARVEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 4 and hour 14
+[['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST']] for day 4 and hour 15
+[['EAST'], ['SOUTH'], ['EAST'], ['PASS']] for day 4 and hour 16
+[['COLLECT_FERTILIZER'], ['DIG'], ['COLLECT_FERTILIZER'], ['DIG']] for day 4 and hour 17
+[['SOUTH'], ['PLANT', 'TOMATO'], ['NORTH'], ['NORTH']] for day 4 and hour 18
+[['SOUTH'], ['WATER'], ['SOUTH'], ['PASS']] for day 4 and hour 19
+[['COLLECT_FERTILIZER'], ['NORTH'], ['NORTH'], ['NORTH']] for day 4 and hour 20
+[['NORTH'], ['NORTH'], ['NORTH'], ['NORTH']] for day 4 and hour 21
+[['WEST'], ['PLANT', 'MELON'], ['NORTH'], ['PASS']] for day 4 and hour 22
+[['NORTH'], ['NORTH'], ['PASS'], ['NORTH']] for day 4 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 5 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 5 and hour 1
+FOR 5 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 5 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['WEST']] for day 5 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['NORTH']] for day 5 and hour 4
+FOR 5 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 2, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['SOUTH']] for day 5 and hour 5
+[['NORTH'], ['NORTH'], ['WATER'], ['COLLECT_FERTILIZER']] for day 5 and hour 6
+[['FEED'], ['FEED'], ['SOUTH'], ['WEST']] for day 5 and hour 7
+FOR 5 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+FOR 5 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+[['CARE'], ['CARE'], ['WEST'], ['NORTH']] for day 5 and hour 8
+[['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST']] for day 5 and hour 9
+[['SOUTH'], ['NORTH'], ['NORTH'], ['NORTH']] for day 5 and hour 10
+[['COLLECT_FERTILIZER'], ['PASS'], ['WEST'], ['PASS']] for day 5 and hour 11
+[['NORTH'], ['PASS'], ['NORTH'], ['NORTH']] for day 5 and hour 12
+[['WEST'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 13
+[['PLANT', 'WHEAT'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 14
+[['WATER'], ['SOUTH'], ['PASS'], ['PASS']] for day 5 and hour 15
+[['NORTH'], ['NORTH'], ['NORTH'], ['NORTH']] for day 5 and hour 16
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 17
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 18
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 19
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 20
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 21
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 22
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 5 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 6 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2]] for day 6 and hour 1
+FOR 6 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 6 and hour 2
+[['NORTH'], ['WEST'], ['NORTH'], ['WEST']] for day 6 and hour 3
+[['WATER'], ['NORTH'], ['WATER'], ['WEST']] for day 6 and hour 4
+[['WEST'], ['NORTH'], ['SOUTH'], ['WEST']] for day 6 and hour 5
+[['FEED'], ['HARVEST'], ['WEST'], ['WATER']] for day 6 and hour 6
+FOR 6 and 7 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+[['CARE'], ['FEED'], ['HARVEST'], ['NORTH']] for day 6 and hour 7
+FOR 6 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['SOUTH'], ['CARE'], ['NORTH'], ['WATER']] for day 6 and hour 8
+[['FEED'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['EAST']] for day 6 and hour 9
+FOR 6 and 10 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['SOUTH'], ['SOUTH'], ['NORTH']] for day 6 and hour 10
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST'], ['NORTH']] for day 6 and hour 11
+[['EAST'], ['WEST'], ['NORTH'], ['PASS']] for day 6 and hour 12
+[['COLLECT_FERTILIZER'], ['WEST'], ['NORTH'], ['PASS']] for day 6 and hour 13
+[['NORTH'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 14
+[['NORTH'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 15
+[['NORTH'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 16
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 17
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 18
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 19
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 20
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 21
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 22
+[['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 6 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 7 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1]] for day 7 and hour 1
+FOR 7 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 7}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 7 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 7 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['WEST']] for day 7 and hour 4
+FOR 7 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 2, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 7 and hour 5
+[['NORTH'], ['NORTH'], ['WATER'], ['WATER']] for day 7 and hour 6
+[['FEED'], ['FEED'], ['SOUTH'], ['SOUTH']] for day 7 and hour 7
+FOR 7 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 7}
+FOR 7 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['CARE'], ['WEST'], ['NORTH']] for day 7 and hour 8
+[['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH']] for day 7 and hour 9
+[['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH']] for day 7 and hour 10
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST'], ['NORTH']] for day 7 and hour 11
+[['EAST'], ['WEST'], ['NORTH'], ['PLANT', 'MELON']] for day 7 and hour 12
+[['NORTH'], ['WATER'], ['PLANT', 'MELON'], ['WATER']] for day 7 and hour 13
+[['WEST'], ['EAST'], ['NORTH'], ['NORTH']] for day 7 and hour 14
+[['WEST'], ['EAST'], ['PLANT', 'MELON'], ['PLANT', 'MELON']] for day 7 and hour 15
+[['WATER'], ['NORTH'], ['WATER'], ['WATER']] for day 7 and hour 16
+[['HARVEST'], ['WEST'], ['EAST'], ['WEST']] for day 7 and hour 17
+[['PLANT', 'MELON'], ['WEST'], ['DIG'], ['PLANT', 'MELON']] for day 7 and hour 18
+[['WATER'], ['WATER'], ['PLANT', 'MELON'], ['WATER']] for day 7 and hour 19
+[['NORTH'], ['WEST'], ['SOUTH'], ['WEST']] for day 7 and hour 20
+[['WATER'], ['WATER'], ['NORTH'], ['SOUTH']] for day 7 and hour 21
+[['SOUTH'], ['WEST'], ['NORTH'], ['WEST']] for day 7 and hour 22
+[['EAST'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['PLANT', 'MELON']] for day 7 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 8 and hour 0
+[['HARVEST'], ['WEST'], ['NORTH'], ['NORTH']] for day 8 and hour 1
+[['FEED'], ['WEST'], ['NORTH'], ['WEST']] for day 8 and hour 2
+FOR 8 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 8 and 3 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['HARVEST'], ['WATER'], ['CARE']] for day 8 and hour 3
+[['WEST'], ['NORTH'], ['WEST'], ['COLLECT_FERTILIZER']] for day 8 and hour 4
+[['FEED'], ['NORTH'], ['HARVEST'], ['WEST']] for day 8 and hour 5
+FOR 8 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 8 and 6 for 3, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['FEED'], ['CARE']] for day 8 and hour 6
+[['NORTH'], ['FEED'], ['SOUTH'], ['WEST']] for day 8 and hour 7
+[['FEED'], ['FEED'], ['COLLECT_FERTILIZER'], ['WEST']] for day 8 and hour 8
+FOR 8 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['NORTH'], ['PLANT', 'MELON']] for day 8 and hour 9
+[['NORTH'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['WEST']] for day 8 and hour 10
+[['FEED'], ['WEST'], ['NORTH'], ['PLANT', 'MELON']] for day 8 and hour 11
+FOR 8 and 12 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 8 and 12 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['WATER'], ['CARE'], ['WATER']] for day 8 and hour 12
+[['SOUTH'], ['NORTH'], ['NORTH'], ['NORTH']] for day 8 and hour 13
+[['WEST'], ['WATER'], ['PLANT', 'MELON'], ['DIG']] for day 8 and hour 14
+[['SOUTH'], ['NORTH'], ['WATER'], ['PLANT', 'MELON']] for day 8 and hour 15
+[['WATER'], ['DIG'], ['WEST'], ['WATER']] for day 8 and hour 16
+[['WEST'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['EAST']] for day 8 and hour 17
+[['WATER'], ['WATER'], ['WATER'], ['WATER']] for day 8 and hour 18
+[['NORTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 8 and hour 19
+[['EAST'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['WEST']] for day 8 and hour 20
+[['NORTH'], ['SOUTH'], ['PASS'], ['PASS']] for day 8 and hour 21
+[['NORTH'], ['SOUTH'], ['PASS'], ['PASS']] for day 8 and hour 22
+[['NORTH'], ['EAST'], ['PASS'], ['PASS']] for day 8 and hour 23
+[['PICKUP', 'WHEAT', 4]] for day 9 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 9 and hour 1
+FOR 9 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 9 and hour 2
+[['WEST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 9 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['WEST']] for day 9 and hour 4
+FOR 9 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 2, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH']] for day 9 and hour 5
+[['NORTH'], ['NORTH'], ['WATER'], ['WATER']] for day 9 and hour 6
+[['FEED'], ['HARVEST'], ['NORTH'], ['NORTH']] for day 9 and hour 7
+FOR 9 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['FEED'], ['WATER'], ['WATER']] for day 9 and hour 8
+FOR 9 and 9 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['NORTH'], ['CARE'], ['NORTH'], ['WEST']] for day 9 and hour 9
+[['NORTH'], ['WEST'], ['WATER'], ['WATER']] for day 9 and hour 10
+[['NORTH'], ['WATER'], ['WEST'], ['SOUTH']] for day 9 and hour 11
+[['WATER'], ['WEST'], ['WATER'], ['NORTH']] for day 9 and hour 12
+[['SOUTH'], ['WATER'], ['SOUTH'], ['SOUTH']] for day 9 and hour 13
+[['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH']] for day 9 and hour 14
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 9 and hour 15
+[['SOUTH'], ['WATER'], ['SOUTH'], ['EAST']] for day 9 and hour 16
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['EAST'], ['NORTH']] for day 9 and hour 17
+[['SOUTH'], ['WATER'], ['COLLECT_FERTILIZER'], ['NORTH']] for day 9 and hour 18
+[['COLLECT_FERTILIZER'], ['NORTH'], ['NORTH'], ['WEST']] for day 9 and hour 19
+[['NORTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 9 and hour 20
+[['NORTH'], ['NORTH'], ['WEST'], ['WEST']] for day 9 and hour 21
+[['NORTH'], ['WEST'], ['WEST'], ['NORTH']] for day 9 and hour 22
+[['NORTH'], ['PLANT', 'MELON'], ['NORTH'], ['WEST']] for day 9 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 10 and hour 0
+[['HARVEST'], ['WEST'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1]] for day 10 and hour 1
+[['FEED'], ['WEST'], ['NORTH'], ['NORTH']] for day 10 and hour 2
+FOR 10 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 10 and 3 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['HARVEST'], ['CARE'], ['NORTH']] for day 10 and hour 3
+[['WEST'], ['NORTH'], ['NORTH'], ['WEST']] for day 10 and hour 4
+[['FEED'], ['NORTH'], ['WATER'], ['WATER']] for day 10 and hour 5
+FOR 10 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['WEST'], ['WEST']] for day 10 and hour 6
+[['NORTH'], ['SOUTH'], ['WEST'], ['NORTH']] for day 10 and hour 7
+[['NORTH'], ['HARVEST'], ['WATER'], ['NORTH']] for day 10 and hour 8
+[['FEED'], ['FEED'], ['WEST'], ['WATER']] for day 10 and hour 9
+FOR 10 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['FEED'], ['WATER'], ['WEST']] for day 10 and hour 10
+[['SOUTH'], ['NORTH'], ['WEST'], ['WATER']] for day 10 and hour 11
+[['FEED'], ['WEST'], ['WATER'], ['SOUTH']] for day 10 and hour 12
+FOR 10 and 13 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WATER'], ['SOUTH'], ['WATER']] for day 10 and hour 13
+[['WEST'], ['SOUTH'], ['WATER'], ['EAST']] for day 10 and hour 14
+[['SOUTH'], ['EAST'], ['EAST'], ['COLLECT_FERTILIZER']] for day 10 and hour 15
+[['WATER'], ['WEST'], ['WATER'], ['SOUTH']] for day 10 and hour 16
+[['EAST'], ['EAST'], ['EAST'], ['NORTH']] for day 10 and hour 17
+[['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['EAST'], ['NORTH']] for day 10 and hour 18
+[['EAST'], ['NORTH'], ['NORTH'], ['WEST']] for day 10 and hour 19
+[['COLLECT_FERTILIZER'], ['NORTH'], ['NORTH'], ['NORTH']] for day 10 and hour 20
+[['NORTH'], ['WEST'], ['WEST'], ['WEST']] for day 10 and hour 21
+[['NORTH'], ['WEST'], ['WEST'], ['PLANT', 'MELON']] for day 10 and hour 22
+[['NORTH'], ['PLANT', 'MELON'], ['WEST'], ['PLANT', 'MELON']] for day 10 and hour 23
+[['PICKUP', 'WHEAT', 6]] for day 11 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 18], ['PICKUP', 'WHEAT', 18], ['PICKUP', 'WHEAT', 18]] for day 11 and hour 1
+FOR 11 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 11 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['PLANT', 'MELON'], ['NORTH'], ['NORTH'], ['CARE'], ['PLANT', 'MELON'], ['NORTH'], ['NORTH']] for day 11 and hour 2
+[['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['WATER'], ['EAST'], ['WATER']] for day 11 and hour 3
+[['FEED'], ['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['NORTH']] for day 11 and hour 4
+FOR 11 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 2, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['NORTH'], ['NORTH'], ['PLANT', 'MELON'], ['NORTH'], ['PLANT', 'MELON'], ['NORTH'], ['NORTH']] for day 11 and hour 5
+[['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['SOUTH']] for day 11 and hour 6
+[['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST'], ['SOUTH'], ['WEST']] for day 11 and hour 7
+FOR 11 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['FEED'], ['WATER'], ['PLANT', 'MELON'], ['WATER'], ['NORTH'], ['NORTH'], ['WEST']] for day 11 and hour 8
+FOR 11 and 9 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['NORTH'], ['CARE'], ['NORTH'], ['WATER'], ['SOUTH'], ['WEST'], ['WEST'], ['COLLECT_FERTILIZER']] for day 11 and hour 9
+[['NORTH'], ['WEST'], ['WATER'], ['NORTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['EAST']] for day 11 and hour 10
+[['WATER'], ['WATER'], ['WEST'], ['PLANT', 'MELON'], ['WEST'], ['NORTH'], ['SOUTH'], ['SOUTH']] for day 11 and hour 11
+[['NORTH'], ['WEST'], ['WATER'], ['WATER'], ['EAST'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER']] for day 11 and hour 12
+[['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WEST'], ['EAST'], ['EAST'], ['EAST']] for day 11 and hour 13
+[['WEST'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['WEST'], ['EAST'], ['EAST'], ['NORTH']] for day 11 and hour 14
+[['WATER'], ['DIG'], ['DIG'], ['WATER'], ['WATER'], ['NORTH'], ['WEST'], ['EAST']] for day 11 and hour 15
+[['NORTH'], ['PLANT', 'MELON'], ['WEST'], ['EAST'], ['WEST'], ['EAST'], ['EAST'], ['PASS']] for day 11 and hour 16
+[['PLANT', 'MELON'], ['WATER'], ['DIG'], ['WEST'], ['PLANT', 'MELON'], ['PASS'], ['EAST'], ['PASS']] for day 11 and hour 17
+[['WATER'], ['NORTH'], ['PLANT', 'MELON'], ['EAST'], ['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 18
+[['WEST'], ['WEST'], ['SOUTH'], ['PASS'], ['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 19
+[['WATER'], ['PLANT', 'MELON'], ['NORTH'], ['PASS'], ['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 20
+[['WEST'], ['SOUTH'], ['SOUTH'], ['PASS'], ['EAST'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 21
+[['WATER'], ['DIG'], ['NORTH'], ['PASS'], ['WEST'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 22
+[['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['PASS'], ['PASS'], ['PASS']] for day 11 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 13 and hour 0
+[['HARVEST'], ['PICKUP', 'WHEAT', 3], ['NORTH'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 13 and hour 1
+[['FEED'], ['WATER'], ['WEST'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH']] for day 13 and hour 2
+FOR 13 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 13 and 3 for 6, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['EAST'], ['HARVEST'], ['NORTH'], ['WATER'], ['NORTH'], ['CARE'], ['NORTH']] for day 13 and hour 3
+[['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['EAST'], ['WATER'], ['EAST'], ['WATER']] for day 13 and hour 4
+[['FEED'], ['EAST'], ['HARVEST'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 13 and hour 5
+FOR 13 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['CARE'], ['FEED'], ['FEED'], ['WATER'], ['WATER'], ['WATER'], ['EAST'], ['WATER']] for day 13 and hour 6
+FOR 13 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['NORTH'], ['CARE'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 13 and hour 7
+[['FEED'], ['NORTH'], ['HARVEST'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['WATER']] for day 13 and hour 8
+FOR 13 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['FEED'], ['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 13 and hour 9
+FOR 13 and 10 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 13 and 10 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['NORTH'], ['CARE'], ['NORTH'], ['CARE'], ['WEST'], ['WATER'], ['NORTH'], ['WATER']] for day 13 and hour 10
+[['FEED'], ['WEST'], ['WATER'], ['WEST'], ['WATER'], ['WEST'], ['WEST'], ['WEST']] for day 13 and hour 11
+FOR 13 and 12 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['WEST'], ['NORTH'], ['WATER'], ['WATER'], ['WATER']] for day 13 and hour 12
+[['WEST'], ['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['WEST'], ['WEST'], ['WEST']] for day 13 and hour 13
+[['WATER'], ['HARVEST'], ['WEST'], ['WEST'], ['WEST'], ['WEST'], ['WEST'], ['SOUTH']] for day 13 and hour 14
+[['NORTH'], ['HARVEST'], ['WATER'], ['WEST'], ['WEST'], ['WATER'], ['WATER'], ['WEST']] for day 13 and hour 15
+[['WATER'], ['HARVEST'], ['WEST'], ['WEST'], ['WATER'], ['WEST'], ['SOUTH'], ['WATER']] for day 13 and hour 16
+[['WEST'], ['HARVEST'], ['WATER'], ['NORTH'], ['SOUTH'], ['WATER'], ['WEST'], ['SOUTH']] for day 13 and hour 17
+[['WATER'], ['HARVEST'], ['WEST'], ['SOUTH'], ['WEST'], ['SOUTH'], ['WATER'], ['SOUTH']] for day 13 and hour 18
+[['SOUTH'], ['HARVEST'], ['WATER'], ['WEST'], ['WATER'], ['EAST'], ['SOUTH'], ['DIG']] for day 13 and hour 19
+[['EAST'], ['WEST'], ['EAST'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['PLANT', 'MELON']] for day 13 and hour 20
+[['SOUTH'], ['EAST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST']] for day 13 and hour 21
+[['WATER'], ['HARVEST'], ['SOUTH'], ['EAST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['EAST']] for day 13 and hour 22
+[['EAST'], ['WEST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST']] for day 13 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 14 and hour 0
+[['WEST'], ['PICKUP', 'WHEAT', 3], ['NORTH'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 14 and hour 1
+[['FEED'], ['WATER'], ['HARVEST'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['EAST']] for day 14 and hour 2
+FOR 14 and 3 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['EAST'], ['NORTH'], ['NORTH']] for day 14 and hour 3
+[['EAST'], ['NORTH'], ['WEST'], ['WATER'], ['EAST'], ['WATER'], ['EAST'], ['EAST']] for day 14 and hour 4
+[['FEED'], ['NORTH'], ['HARVEST'], ['EAST'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH']] for day 14 and hour 5
+FOR 14 and 6 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WATER'], ['FEED'], ['FEED'], ['EAST'], ['WATER'], ['WEST'], ['WATER']] for day 14 and hour 6
+FOR 14 and 7 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['NORTH'], ['WEST'], ['EAST'], ['CARE'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH']] for day 14 and hour 7
+[['WEST'], ['FEED'], ['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER']] for day 14 and hour 8
+FOR 14 and 9 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['FEED'], ['CARE'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['PLANT', 'MELON'], ['NORTH']] for day 14 and hour 9
+FOR 14 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['EAST'], ['FEED'], ['WATER'], ['WATER'], ['WATER'], ['WATER']] for day 14 and hour 10
+FOR 14 and 11 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['EAST'], ['NORTH'], ['NORTH'], ['CARE'], ['EAST'], ['SOUTH'], ['WEST'], ['SOUTH']] for day 14 and hour 11
+[['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['PLANT', 'MELON'], ['NORTH'], ['COLLECT_FERTILIZER'], ['EAST']] for day 14 and hour 12
+[['EAST'], ['EAST'], ['WATER'], ['WATER'], ['WATER'], ['EAST'], ['EAST'], ['NORTH']] for day 14 and hour 13
+[['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 14 and hour 14
+[['FEED'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WEST'], ['NORTH']] for day 14 and hour 15
+FOR 14 and 16 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['WEST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['SOUTH']] for day 14 and hour 16
+[['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 14 and hour 17
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['EAST'], ['WEST'], ['NORTH']] for day 14 and hour 18
+[['SOUTH'], ['SOUTH'], ['SOUTH'], ['PLANT', 'MELON'], ['WEST'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['EAST']] for day 14 and hour 19
+[['EAST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['PLANT', 'MELON'], ['PLANT', 'MELON']] for day 14 and hour 20
+[['WATER'], ['NORTH'], ['EAST'], ['DIG'], ['EAST'], ['SOUTH'], ['DIG'], ['WEST']] for day 14 and hour 21
+[['NORTH'], ['SOUTH'], ['SOUTH'], ['PLANT', 'MELON'], ['WEST'], ['WEST'], ['PLANT', 'MELON'], ['EAST']] for day 14 and hour 22
+[['WATER'], ['NORTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST']] for day 14 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 15 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16], ['PICKUP', 'WHEAT', 16]] for day 15 and hour 1
+FOR 15 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 15 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['NORTH'], ['EAST'], ['CARE'], ['WATER'], ['NORTH'], ['NORTH']] for day 15 and hour 2
+[['WEST'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST']] for day 15 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['NORTH']] for day 15 and hour 4
+FOR 15 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 3, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['WEST'], ['NORTH'], ['HARVEST'], ['EAST'], ['NORTH'], ['NORTH']] for day 15 and hour 5
+[['NORTH'], ['FEED'], ['NORTH'], ['WATER'], ['PLANT', 'MELON'], ['WATER'], ['WATER'], ['WATER']] for day 15 and hour 6
+FOR 15 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['FEED'], ['CARE'], ['HARVEST'], ['EAST'], ['WATER'], ['NORTH'], ['EAST'], ['SOUTH']] for day 15 and hour 7
+FOR 15 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['NORTH'], ['FEED'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['WEST']] for day 15 and hour 8
+FOR 15 and 9 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['WEST'], ['FEED'], ['CARE'], ['FEED'], ['NORTH'], ['WEST'], ['WEST'], ['NORTH']] for day 15 and hour 9
+FOR 15 and 10 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 15 and 10 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['WATER'], ['CARE'], ['NORTH'], ['CARE'], ['WATER'], ['NORTH'], ['WEST'], ['NORTH']] for day 15 and hour 10
+[['NORTH'], ['COLLECT_FERTILIZER'], ['WATER'], ['WEST'], ['WEST'], ['WATER'], ['NORTH'], ['WATER']] for day 15 and hour 11
+[['WATER'], ['NORTH'], ['NORTH'], ['WEST'], ['WEST'], ['WEST'], ['NORTH'], ['WEST']] for day 15 and hour 12
+[['NORTH'], ['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['WATER'], ['WATER']] for day 15 and hour 13
+[['NORTH'], ['NORTH'], ['WEST'], ['WEST'], ['WEST'], ['WATER'], ['WEST'], ['SOUTH']] for day 15 and hour 14
+[['WATER'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER'], ['WEST'], ['WATER'], ['WEST']] for day 15 and hour 15
+[['WEST'], ['WEST'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WATER']] for day 15 and hour 16
+[['WATER'], ['WEST'], ['WATER'], ['WEST'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['EAST']] for day 15 and hour 17
+[['WEST'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST']] for day 15 and hour 18
+[['WATER'], ['HARVEST'], ['NORTH'], ['SOUTH'], ['EAST'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['EAST']] for day 15 and hour 19
+[['EAST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['WEST'], ['WEST']] for day 15 and hour 20
+[['EAST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['EAST'], ['EAST'], ['WEST'], ['WEST']] for day 15 and hour 21
+[['EAST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['PLANT', 'MELON'], ['WEST']] for day 15 and hour 22
+[['SOUTH'], ['WEST'], ['EAST'], ['COLLECT_FERTILIZER'], ['EAST'], ['SOUTH'], ['PLANT', 'MELON'], ['WEST']] for day 15 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 16 and hour 0
+[['HARVEST'], ['PICKUP', 'WHEAT', 8], ['NORTH'], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8]] for day 16 and hour 1
+[['FEED'], ['WATER'], ['WEST'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH']] for day 16 and hour 2
+FOR 16 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 16 and 3 for 6, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['HARVEST'], ['NORTH'], ['WATER'], ['NORTH'], ['CARE'], ['NORTH']] for day 16 and hour 3
+[['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['WEST'], ['WATER'], ['EAST'], ['WATER']] for day 16 and hour 4
+[['FEED'], ['EAST'], ['NORTH'], ['NORTH'], ['HARVEST'], ['EAST'], ['NORTH'], ['EAST']] for day 16 and hour 5
+FOR 16 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['FEED'], ['WATER'], ['FEED'], ['WATER'], ['EAST'], ['WATER']] for day 16 and hour 6
+FOR 16 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+FOR 16 and 7 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['NORTH'], ['CARE'], ['EAST'], ['EAST'], ['CARE'], ['EAST'], ['NORTH'], ['NORTH']] for day 16 and hour 7
+[['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['EAST'], ['WATER'], ['WATER']] for day 16 and hour 8
+[['FEED'], ['FEED'], ['EAST'], ['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['EAST']] for day 16 and hour 9
+FOR 16 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 16 and 10 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['CARE'], ['CARE'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH']] for day 16 and hour 10
+[['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH'], ['NORTH']] for day 16 and hour 11
+[['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WATER']] for day 16 and hour 12
+[['EAST'], ['NORTH'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['DIG'], ['SOUTH'], ['WEST']] for day 16 and hour 13
+[['EAST'], ['EAST'], ['WATER'], ['WEST'], ['WEST'], ['PLANT', 'MELON'], ['SOUTH'], ['SOUTH']] for day 16 and hour 14
+[['FEED'], ['WATER'], ['EAST'], ['EAST'], ['COLLECT_FERTILIZER'], ['WATER'], ['SOUTH'], ['SOUTH']] for day 16 and hour 15
+FOR 16 and 16 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['WEST'], ['EAST']] for day 16 and hour 16
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['EAST']] for day 16 and hour 17
+[['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['EAST'], ['WEST'], ['NORTH']] for day 16 and hour 18
+[['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST'], ['WEST'], ['WEST'], ['EAST'], ['WEST'], ['EAST']] for day 16 and hour 19
+[['SOUTH'], ['PLANT', 'MELON'], ['SOUTH'], ['SOUTH'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['WEST'], ['PLANT', 'MELON']] for day 16 and hour 20
+[['EAST'], ['NORTH'], ['WEST'], ['WEST'], ['EAST'], ['SOUTH'], ['PLANT', 'MELON'], ['NORTH']] for day 16 and hour 21
+[['WATER'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['EAST'], ['NORTH'], ['EAST'], ['PLANT', 'MELON']] for day 16 and hour 22
+[['NORTH'], ['NORTH'], ['EAST'], ['EAST'], ['WEST'], ['SOUTH'], ['WEST'], ['SOUTH']] for day 16 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 17 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2], ['PICKUP', 'WHEAT', 2]] for day 17 and hour 1
+FOR 17 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 17 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['NORTH'], ['EAST'], ['CARE'], ['WATER'], ['NORTH'], ['NORTH']] for day 17 and hour 2
+[['WEST'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 17 and hour 3
+[['FEED'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WATER']] for day 17 and hour 4
+FOR 17 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 2, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['WEST'], ['NORTH'], ['NORTH'], ['EAST'], ['WEST'], ['NORTH']] for day 17 and hour 5
+[['NORTH'], ['FEED'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER']] for day 17 and hour 6
+FOR 17 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+[['FEED'], ['CARE'], ['FEED'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH']] for day 17 and hour 7
+FOR 17 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 17 and 8 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['NORTH'], ['CARE'], ['NORTH'], ['NORTH'], ['WEST'], ['WATER'], ['WATER']] for day 17 and hour 8
+[['EAST'], ['NORTH'], ['NORTH'], ['WEST'], ['WEST'], ['WEST'], ['HARVEST'], ['WEST']] for day 17 and hour 9
+[['EAST'], ['FEED'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['PLANT', 'MELON'], ['WATER']] for day 17 and hour 10
+FOR 17 and 11 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['EAST'], ['CARE'], ['EAST'], ['EAST'], ['NORTH'], ['WEST'], ['WATER'], ['NORTH']] for day 17 and hour 11
+[['EAST'], ['WEST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['WATER'], ['NORTH'], ['NORTH'], ['WATER']] for day 17 and hour 12
+[['FEED'], ['WEST'], ['WEST'], ['WEST'], ['HARVEST'], ['WEST'], ['WATER'], ['WEST']] for day 17 and hour 13
+FOR 17 and 14 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+[['CARE'], ['NORTH'], ['WATER'], ['SOUTH'], ['PLANT', 'MELON'], ['WEST'], ['NORTH'], ['WATER']] for day 17 and hour 14
+[['WEST'], ['NORTH'], ['WEST'], ['WEST'], ['WATER'], ['WATER'], ['WATER'], ['HARVEST']] for day 17 and hour 15
+[['NORTH'], ['WATER'], ['WEST'], ['NORTH'], ['WEST'], ['NORTH'], ['SOUTH'], ['PLANT', 'MELON']] for day 17 and hour 16
+[['WEST'], ['WEST'], ['WATER'], ['WEST'], ['WATER'], ['WATER'], ['WEST'], ['WATER']] for day 17 and hour 17
+[['NORTH'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 17 and hour 18
+[['WEST'], ['WEST'], ['WATER'], ['WEST'], ['WEST'], ['EAST'], ['EAST'], ['SOUTH']] for day 17 and hour 19
+[['HARVEST'], ['HARVEST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['EAST']] for day 17 and hour 20
+[['PLANT', 'MELON'], ['HARVEST'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST']] for day 17 and hour 21
+[['WATER'], ['EAST'], ['DIG'], ['NORTH'], ['NORTH'], ['DIG'], ['COLLECT_FERTILIZER'], ['EAST']] for day 17 and hour 22
+[['WEST'], ['WEST'], ['EAST'], ['SOUTH'], ['EAST'], ['EAST'], ['WEST'], ['EAST']] for day 17 and hour 23
+[['PICKUP', 'WHEAT', 11]] for day 18 and hour 0
+[['HARVEST'], ['PICKUP', 'WHEAT', 8], ['PLANT', 'MELON'], ['PICKUP', 'WHEAT', 8], ['WEST']] for day 18 and hour 1
+[['FEED'], ['WATER'], ['WATER'], ['EAST'], ['HARVEST'], ['NORTH'], ['PICKUP', 'WHEAT', 3], ['WATER'], ['WEST'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 18 and hour 2
+FOR 18 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 18 and 3 for 9, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['EAST'], ['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['NORTH'], ['CARE'], ['EAST'], ['NORTH']] for day 18 and hour 3
+[['WEST'], ['EAST'], ['NORTH'], ['WATER'], ['HARVEST'], ['NORTH'], ['WATER'], ['EAST'], ['EAST'], ['NORTH'], ['WATER'], ['EAST']] for day 18 and hour 4
+[['FEED'], ['EAST'], ['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['EAST'], ['EAST'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH']] for day 18 and hour 5
+FOR 18 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['NORTH'], ['WATER'], ['HARVEST'], ['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH']] for day 18 and hour 6
+[['NORTH'], ['FEED'], ['NORTH'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['WATER'], ['EAST'], ['NORTH'], ['WATER']] for day 18 and hour 7
+FOR 18 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+[['FEED'], ['CARE'], ['WEST'], ['FEED'], ['WATER'], ['EAST'], ['WATER'], ['WATER'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH']] for day 18 and hour 8
+FOR 18 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 18 and 9 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+[['CARE'], ['NORTH'], ['FEED'], ['CARE'], ['EAST'], ['NORTH'], ['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['NORTH'], ['WATER']] for day 18 and hour 9
+[['NORTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['EAST'], ['EAST'], ['SOUTH'], ['WATER'], ['NORTH']] for day 18 and hour 10
+[['FEED'], ['HARVEST'], ['WATER'], ['NORTH'], ['EAST'], ['NORTH'], ['EAST'], ['WATER'], ['EAST'], ['WATER'], ['EAST'], ['WATER']] for day 18 and hour 11
+FOR 18 and 12 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['WEST'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['WATER'], ['EAST']] for day 18 and hour 12
+FOR 18 and 13 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['WEST'], ['CARE'], ['WATER'], ['NORTH'], ['EAST'], ['EAST'], ['SOUTH'], ['WATER'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH']] for day 18 and hour 13
+[['EAST'], ['NORTH'], ['EAST'], ['WATER'], ['EAST'], ['WATER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['EAST']] for day 18 and hour 14
+[['COLLECT_FERTILIZER'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['EAST'], ['EAST'], ['EAST'], ['EAST'], ['EAST']] for day 18 and hour 15
+[['SOUTH'], ['EAST'], ['WATER'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['PLANT', 'MELON'], ['EAST'], ['EAST'], ['EAST'], ['NORTH']] for day 18 and hour 16
+[['COLLECT_FERTILIZER'], ['WATER'], ['SOUTH'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['PLANT', 'MELON'], ['PLANT', 'MELON'], ['PASS'], ['NORTH'], ['EAST']] for day 18 and hour 17
+[['EAST'], ['SOUTH'], ['PLANT', 'MELON'], ['SOUTH'], ['WEST'], ['WEST'], ['WEST'], ['PLANT', 'MELON'], ['SOUTH'], ['NORTH'], ['NORTH'], ['WEST']] for day 18 and hour 18
+[['WEST'], ['SOUTH'], ['WATER'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['PASS'], ['PASS'], ['NORTH'], ['EAST'], ['WEST']] for day 18 and hour 19
+[['EAST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['PASS'], ['PASS'], ['NORTH'], ['PASS'], ['WEST']] for day 18 and hour 20
+[['EAST'], ['WEST'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['WEST'], ['WEST'], ['WEST'], ['PASS'], ['PASS'], ['PASS'], ['PASS'], ['WEST']] for day 18 and hour 21
+[['EAST'], ['COLLECT_FERTILIZER'], ['EAST'], ['EAST'], ['SOUTH'], ['WEST'], ['WEST'], ['PASS'], ['NORTH'], ['NORTH'], ['WEST'], ['WEST']] for day 18 and hour 22
+[['EAST'], ['WEST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['WEST'], ['PLANT', 'MELON'], ['PASS'], ['NORTH'], ['PASS'], ['WEST'], ['WEST']] for day 18 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 20 and hour 0
+[['WEST'], ['PICKUP', 'WHEAT', 13], ['PICKUP', 'WHEAT', 13], ['PICKUP', 'WHEAT', 13], ['HARVEST'], ['PICKUP', 'WHEAT', 13], ['PICKUP', 'WHEAT', 13], ['PICKUP', 'WHEAT', 13], ['PICKUP', 'WHEAT', 13]] for day 20 and hour 1
+[['FEED'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['EAST'], ['NORTH'], ['SOUTH'], ['WATER'], ['WATER']] for day 20 and hour 2
+FOR 20 and 3 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 3, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['CARE'], ['WEST'], ['SOUTH'], ['EAST'], ['WATER'], ['WEST'], ['SOUTH'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['SOUTH']] for day 20 and hour 3
+[['NORTH'], ['FEED'], ['WATER'], ['WATER'], ['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['EAST'], ['SOUTH'], ['WATER'], ['WATER']] for day 20 and hour 4
+FOR 20 and 5 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['FEED'], ['CARE'], ['WEST'], ['EAST'], ['WATER'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['SOUTH'], ['NORTH'], ['NORTH']] for day 20 and hour 5
+FOR 20 and 6 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 1, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['CARE'], ['NORTH'], ['FEED'], ['FEED'], ['EAST'], ['NORTH'], ['PLANT', 'TOMATO'], ['WATER'], ['NORTH'], ['SOUTH'], ['WATER'], ['SOUTH']] for day 20 and hour 6
+FOR 20 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 20 and 7 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['NORTH'], ['EAST'], ['CARE'], ['CARE'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['SOUTH']] for day 20 and hour 7
+[['FEED'], ['EAST'], ['SOUTH'], ['NORTH'], ['WATER'], ['WATER'], ['WEST'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH']] for day 20 and hour 8
+FOR 20 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['EAST'], ['FEED'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 20 and hour 9
+FOR 20 and 10 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['NORTH'], ['FEED'], ['CARE'], ['FEED'], ['WATER'], ['WATER'], ['FEED'], ['WATER'], ['WATER'], ['WEST'], ['WATER'], ['NORTH']] for day 20 and hour 10
+FOR 20 and 11 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+FOR 20 and 11 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['HARVEST'], ['CARE'], ['WEST'], ['CARE'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WATER'], ['HARVEST'], ['WEST']] for day 20 and hour 11
+[['PLANT', 'TOMATO'], ['EAST'], ['FEED'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['NORTH'], ['EAST'], ['NORTH']] for day 20 and hour 12
+FOR 20 and 13 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['WATER'], ['WATER'], ['CARE'], ['NORTH'], ['EAST'], ['EAST'], ['NORTH'], ['WEST'], ['WATER'], ['NORTH'], ['SOUTH'], ['NORTH']] for day 20 and hour 13
+[['SOUTH'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['HARVEST'], ['EAST'], ['SOUTH'], ['NORTH'], ['EAST']] for day 20 and hour 14
+[['SOUTH'], ['WATER'], ['NORTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['HARVEST'], ['EAST'], ['EAST'], ['SOUTH'], ['WEST']] for day 20 and hour 15
+[['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['WEST'], ['SOUTH'], ['WATER'], ['HARVEST'], ['EAST'], ['WEST'], ['SOUTH'], ['COLLECT_FERTILIZER']] for day 20 and hour 16
+[['WATER'], ['SOUTH'], ['NORTH'], ['WEST'], ['WEST'], ['WEST'], ['EAST'], ['SOUTH'], ['EAST'], ['NORTH'], ['SOUTH'], ['SOUTH']] for day 20 and hour 17
+[['SOUTH'], ['SOUTH'], ['EAST'], ['WEST'], ['HARVEST'], ['WEST'], ['NORTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 20 and hour 18
+[['EAST'], ['SOUTH'], ['EAST'], ['WEST'], ['HARVEST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH']] for day 20 and hour 19
+[['HARVEST'], ['WATER'], ['EAST'], ['HARVEST'], ['HARVEST'], ['WEST'], ['EAST'], ['EAST'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH']] for day 20 and hour 20
+[['EAST'], ['WEST'], ['NORTH'], ['HARVEST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH'], ['EAST'], ['SOUTH']] for day 20 and hour 21
+[['NORTH'], ['NORTH'], ['NORTH'], ['HARVEST'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST'], ['SOUTH']] for day 20 and hour 22
+[['EAST'], ['WEST'], ['HARVEST'], ['HARVEST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['WEST'], ['NORTH'], ['PLANT', 'MELON'], ['PLANT', 'MELON']] for day 20 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 21 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4], ['PICKUP', 'WHEAT', 4]] for day 21 and hour 1
+FOR 21 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 21 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 21 and 2 for 8, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['WATER'], ['WEST'], ['CARE'], ['WATER'], ['WATER'], ['EAST'], ['CARE'], ['WATER'], ['WATER'], ['WEST']] for day 21 and hour 2
+[['WEST'], ['HARVEST'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WEST']] for day 21 and hour 3
+[['FEED'], ['PLANT', 'TOMATO'], ['WATER'], ['NORTH'], ['PLANT', 'TOMATO'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER']] for day 21 and hour 4
+FOR 21 and 5 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WATER'], ['WEST'], ['WEST'], ['WATER'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WEST'], ['WEST']] for day 21 and hour 5
+[['NORTH'], ['EAST'], ['FEED'], ['NORTH'], ['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['SOUTH'], ['SOUTH'], ['WATER']] for day 21 and hour 6
+FOR 21 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['FEED'], ['EAST'], ['CARE'], ['HARVEST'], ['NORTH'], ['NORTH'], ['WEST'], ['HARVEST'], ['EAST'], ['WEST'], ['WEST'], ['WEST']] for day 21 and hour 7
+FOR 21 and 8 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['SOUTH'], ['FEED'], ['EAST'], ['HARVEST'], ['WEST'], ['HARVEST'], ['WATER'], ['WEST'], ['NORTH'], ['WATER']] for day 21 and hour 8
+FOR 21 and 9 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 21 and 9 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['EAST'], ['CARE'], ['FEED'], ['CARE'], ['NORTH'], ['SOUTH'], ['FEED'], ['SOUTH'], ['NORTH'], ['WEST'], ['WATER'], ['WEST']] for day 21 and hour 9
+FOR 21 and 10 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['EAST'], ['NORTH'], ['CARE'], ['WEST'], ['SOUTH'], ['SOUTH'], ['FEED'], ['WEST'], ['WATER'], ['WEST'], ['WEST'], ['WATER']] for day 21 and hour 10
+[['EAST'], ['NORTH'], ['WEST'], ['WATER'], ['WEST'], ['WEST'], ['NORTH'], ['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['SOUTH']] for day 21 and hour 11
+[['EAST'], ['FEED'], ['FEED'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['WEST'], ['WEST'], ['WATER'], ['WATER'], ['EAST'], ['WATER']] for day 21 and hour 12
+FOR 21 and 13 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 21 and 13 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['FEED'], ['CARE'], ['CARE'], ['WATER'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST']] for day 21 and hour 13
+FOR 21 and 14 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['EAST'], ['EAST'], ['NORTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['EAST']] for day 21 and hour 14
+[['WEST'], ['SOUTH'], ['NORTH'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['NORTH'], ['WATER'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['NORTH']] for day 21 and hour 15
+[['HARVEST'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST'], ['EAST'], ['SOUTH'], ['NORTH'], ['PLANT', 'MELON'], ['SOUTH'], ['WEST']] for day 21 and hour 16
+[['HARVEST'], ['HARVEST'], ['WATER'], ['WEST'], ['COLLECT_FERTILIZER'], ['WEST'], ['WEST'], ['NORTH'], ['SOUTH'], ['WATER'], ['DIG'], ['SOUTH']] for day 21 and hour 17
+[['HARVEST'], ['HARVEST'], ['NORTH'], ['EAST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['NORTH'], ['WEST'], ['PLANT', 'MELON'], ['SOUTH']] for day 21 and hour 18
+[['HARVEST'], ['HARVEST'], ['WEST'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['NORTH'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['PLANT', 'TOMATO'], ['PLANT', 'MELON'], ['WEST'], ['SOUTH']] for day 21 and hour 19
+[['HARVEST'], ['HARVEST'], ['WATER'], ['WEST'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['PLANT', 'TOMATO'], ['SOUTH'], ['PLANT', 'MELON'], ['PASS']] for day 21 and hour 20
+[['HARVEST'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['EAST'], ['NORTH'], ['PLANT', 'TOMATO'], ['PLANT', 'MELON'], ['WEST'], ['SOUTH']] for day 21 and hour 21
+[['HARVEST'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['NORTH'], ['PLANT', 'TOMATO'], ['EAST'], ['SOUTH'], ['WEST']] for day 21 and hour 22
+[['HARVEST'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['WEST'], ['EAST'], ['NORTH'], ['PLANT', 'TOMATO'], ['PASS'], ['PASS'], ['PASS']] for day 21 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 22 and hour 0
+[['WEST'], ['WATER'], ['PICKUP', 'WHEAT', 12], ['PICKUP', 'WHEAT', 12], ['HARVEST'], ['WATER'], ['PICKUP', 'WHEAT', 12]] for day 22 and hour 1
+[['FEED'], ['WEST'], ['WATER'], ['WEST'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH'], ['SOUTH'], ['EAST'], ['EAST'], ['WATER']] for day 22 and hour 2
+FOR 22 and 3 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 3, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['SOUTH'], ['SOUTH'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WEST'], ['EAST'], ['WATER'], ['NORTH']] for day 22 and hour 3
+[['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['WEST'], ['EAST'], ['SOUTH'], ['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['SOUTH']] for day 22 and hour 4
+[['FEED'], ['NORTH'], ['WEST'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['EAST']] for day 22 and hour 5
+FOR 22 and 6 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WATER'], ['FEED'], ['WATER'], ['FEED'], ['FEED'], ['SOUTH'], ['HARVEST'], ['NORTH'], ['NORTH'], ['EAST'], ['WEST']] for day 22 and hour 6
+FOR 22 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['NORTH'], ['WEST'], ['CARE'], ['WEST'], ['NORTH'], ['FEED'], ['WEST'], ['PLANT', 'CARROT'], ['EAST'], ['WATER'], ['HARVEST'], ['NORTH']] for day 22 and hour 7
+[['WEST'], ['FEED'], ['SOUTH'], ['WEST'], ['NORTH'], ['FEED'], ['NORTH'], ['WATER'], ['NORTH'], ['EAST'], ['EAST'], ['WEST']] for day 22 and hour 8
+[['FEED'], ['FEED'], ['FEED'], ['FEED'], ['WATER'], ['FEED'], ['NORTH'], ['EAST'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH']] for day 22 and hour 9
+FOR 22 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 22 and 10 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 22 and 10 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 22 and 10 for 11, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['CARE'], ['CARE'], ['SOUTH'], ['FEED'], ['WATER'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['CARE']] for day 22 and hour 10
+[['NORTH'], ['SOUTH'], ['EAST'], ['COLLECT_FERTILIZER'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['WATER'], ['EAST']] for day 22 and hour 11
+[['FEED'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH']] for day 22 and hour 12
+FOR 22 and 13 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['HARVEST'], ['EAST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['EAST'], ['NORTH'], ['EAST'], ['WATER'], ['EAST']] for day 22 and hour 13
+[['EAST'], ['EAST'], ['NORTH'], ['NORTH'], ['WEST'], ['SOUTH'], ['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['WEST'], ['NORTH']] for day 22 and hour 14
+[['EAST'], ['EAST'], ['NORTH'], ['EAST'], ['HARVEST'], ['EAST'], ['EAST'], ['HARVEST'], ['HARVEST'], ['WEST'], ['WEST'], ['WATER']] for day 22 and hour 15
+[['HARVEST'], ['EAST'], ['EAST'], ['NORTH'], ['NORTH'], ['WATER'], ['WEST'], ['PLANT', 'CARROT'], ['PLANT', 'CARROT'], ['HARVEST'], ['HARVEST'], ['SOUTH']] for day 22 and hour 16
+[['PLANT', 'CARROT'], ['EAST'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO']] for day 22 and hour 17
+[['WATER'], ['FEED'], ['EAST'], ['NORTH'], ['EAST'], ['NORTH'], ['EAST'], ['WEST'], ['SOUTH'], ['WEST'], ['WATER'], ['WATER']] for day 22 and hour 18
+[['EAST'], ['FEED'], ['FEED'], ['NORTH'], ['EAST'], ['WEST'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 22 and hour 19
+[['EAST'], ['FEED'], ['NORTH'], ['WEST'], ['NORTH'], ['WEST'], ['EAST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH']] for day 22 and hour 20
+[['FEED'], ['FEED'], ['WEST'], ['HARVEST'], ['EAST'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 22 and hour 21
+[['SOUTH'], ['NORTH'], ['NORTH'], ['HARVEST'], ['SOUTH'], ['PLANT', 'CARROT'], ['EAST'], ['WEST'], ['SOUTH'], ['WEST'], ['WEST'], ['WEST']] for day 22 and hour 22
+[['SOUTH'], ['NORTH'], ['WEST'], ['HARVEST'], ['NORTH'], ['EAST'], ['CARE'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 22 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 23 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1]] for day 23 and hour 1
+FOR 23 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 23 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 23 and 2 for 8, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['WATER'], ['EAST'], ['CARE'], ['WATER'], ['WATER'], ['WEST'], ['CARE'], ['WATER'], ['WATER'], ['NORTH']] for day 23 and hour 2
+[['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH'], ['WEST'], ['NORTH']] for day 23 and hour 3
+[['WATER'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER'], ['WATER'], ['WATER']] for day 23 and hour 4
+[['WEST'], ['EAST'], ['WEST'], ['HARVEST'], ['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['EAST'], ['SOUTH'], ['NORTH']] for day 23 and hour 5
+[['FEED'], ['FEED'], ['FEED'], ['PLANT', 'CARROT'], ['FEED'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['SOUTH'], ['WATER']] for day 23 and hour 6
+FOR 23 and 7 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 23 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 23 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['CARE'], ['CARE'], ['CARE'], ['WATER'], ['FEED'], ['EAST'], ['WEST'], ['WEST'], ['SOUTH'], ['HARVEST'], ['NORTH'], ['EAST']] for day 23 and hour 7
+[['NORTH'], ['NORTH'], ['SOUTH'], ['NORTH'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WATER'], ['PLANT', 'CARROT'], ['WEST'], ['DIG']] for day 23 and hour 8
+[['FEED'], ['FEED'], ['FEED'], ['WATER'], ['SOUTH'], ['FEED'], ['FEED'], ['WEST'], ['WEST'], ['WATER'], ['WATER'], ['PLANT', 'TOMATO']] for day 23 and hour 9
+FOR 23 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['FEED'], ['FEED'], ['NORTH'], ['FEED'], ['WEST'], ['FEED'], ['WATER'], ['WATER'], ['NORTH'], ['WEST'], ['WATER']] for day 23 and hour 10
+[['SOUTH'], ['FEED'], ['FEED'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH'], ['WATER'], ['WEST']] for day 23 and hour 11
+[['SOUTH'], ['FEED'], ['FEED'], ['FEED'], ['SOUTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['NORTH']] for day 23 and hour 12
+FOR 23 and 13 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['FEED'], ['FEED'], ['FEED'], ['CARE'], ['SOUTH'], ['WEST'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['WATER'], ['WATER']] for day 23 and hour 13
+FOR 23 and 14 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['FEED'], ['WEST'], ['WEST'], ['NORTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WATER'], ['EAST'], ['SOUTH']] for day 23 and hour 14
+[['SOUTH'], ['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['WEST'], ['NORTH'], ['WEST']] for day 23 and hour 15
+[['SOUTH'], ['FEED'], ['FEED'], ['WEST'], ['WEST'], ['HARVEST'], ['NORTH'], ['EAST'], ['EAST'], ['SOUTH'], ['EAST'], ['WATER']] for day 23 and hour 16
+[['SOUTH'], ['FEED'], ['FEED'], ['HARVEST'], ['NORTH'], ['PLANT', 'CARROT'], ['EAST'], ['EAST'], ['EAST'], ['WEST'], ['NORTH'], ['SOUTH']] for day 23 and hour 17
+[['FEED'], ['FEED'], ['FEED'], ['PLANT', 'CARROT'], ['WEST'], ['WATER'], ['HARVEST'], ['EAST'], ['NORTH'], ['WATER'], ['EAST'], ['WEST']] for day 23 and hour 18
+FOR 23 and 19 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+[['CARE'], ['FEED'], ['FEED'], ['WATER'], ['WATER'], ['SOUTH'], ['PLANT', 'CARROT'], ['HARVEST'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER']] for day 23 and hour 19
+[['WEST'], ['FEED'], ['NORTH'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 23 and hour 20
+[['FEED'], ['FEED'], ['NORTH'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH']] for day 23 and hour 21
+FOR 23 and 22 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['FEED'], ['NORTH'], ['WEST'], ['SOUTH'], ['EAST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH']] for day 23 and hour 22
+[['NORTH'], ['FEED'], ['EAST'], ['SOUTH'], ['EAST'], ['COLLECT_FERTILIZER'], ['EAST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO']] for day 23 and hour 23
+[['PICKUP', 'WHEAT', 8]] for day 24 and hour 0
+[['HARVEST'], ['PICKUP', 'WHEAT', 6], ['PICKUP', 'WHEAT', 6], ['PICKUP', 'WHEAT', 6], ['WEST'], ['PICKUP', 'WHEAT', 6], ['PICKUP', 'WHEAT', 6], ['PICKUP', 'WHEAT', 6]] for day 24 and hour 1
+[['FEED'], ['WATER'], ['WATER'], ['WEST'], ['HARVEST'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WATER'], ['WATER']] for day 24 and hour 2
+FOR 24 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST'], ['SOUTH'], ['EAST'], ['WATER'], ['NORTH'], ['NORTH'], ['NORTH']] for day 24 and hour 3
+[['WEST'], ['SOUTH'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER'], ['WATER'], ['WATER'], ['EAST'], ['SOUTH'], ['WATER'], ['NORTH']] for day 24 and hour 4
+[['FEED'], ['SOUTH'], ['SOUTH'], ['WEST'], ['FEED'], ['NORTH'], ['NORTH'], ['EAST'], ['WEST'], ['NORTH'], ['EAST'], ['NORTH']] for day 24 and hour 5
+FOR 24 and 6 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['WATER'], ['SOUTH'], ['FEED'], ['WATER'], ['SOUTH'], ['NORTH'], ['EAST'], ['NORTH'], ['WATER'], ['WATER']] for day 24 and hour 6
+[['NORTH'], ['FEED'], ['WEST'], ['WEST'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['HARVEST'], ['EAST'], ['EAST'], ['NORTH']] for day 24 and hour 7
+FOR 24 and 8 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+[['FEED'], ['CARE'], ['FEED'], ['FEED'], ['HARVEST'], ['FEED'], ['NORTH'], ['HARVEST'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO'], ['SOUTH'], ['WATER']] for day 24 and hour 8
+FOR 24 and 9 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 24 and 9 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 5}
+FOR 24 and 9 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 4}
+FOR 24 and 9 for 5, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 1, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 0}
+[['CARE'], ['NORTH'], ['CARE'], ['CARE'], ['EAST'], ['CARE'], ['EAST'], ['FEED'], ['WATER'], ['WATER'], ['EAST'], ['WEST']] for day 24 and hour 9
+[['NORTH'], ['WATER'], ['NORTH'], ['COLLECT_FERTILIZER'], ['EAST'], ['SOUTH'], ['EAST'], ['NORTH'], ['EAST'], ['NORTH'], ['WATER'], ['WATER']] for day 24 and hour 10
+[['FEED'], ['NORTH'], ['EAST'], ['EAST'], ['WATER'], ['NORTH'], ['EAST'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH'], ['EAST']] for day 24 and hour 11
+FOR 24 and 12 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['NORTH'], ['NORTH'], ['EAST'], ['EAST'], ['EAST'], ['NORTH'], ['EAST'], ['WATER'], ['EAST'], ['WATER'], ['SOUTH']] for day 24 and hour 12
+[['EAST'], ['EAST'], ['EAST'], ['NORTH'], ['EAST'], ['HARVEST'], ['NORTH'], ['WATER'], ['NORTH'], ['NORTH'], ['WEST'], ['WEST']] for day 24 and hour 13
+[['HARVEST'], ['NORTH'], ['EAST'], ['NORTH'], ['EAST'], ['PLANT', 'CARROT'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER']] for day 24 and hour 14
+[['PLANT', 'CARROT'], ['EAST'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH']] for day 24 and hour 15
+[['WATER'], ['HARVEST'], ['EAST'], ['NORTH'], ['WEST'], ['NORTH'], ['PLANT', 'TOMATO'], ['SOUTH'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO'], ['WEST'], ['SOUTH']] for day 24 and hour 16
+[['EAST'], ['PLANT', 'CARROT'], ['HARVEST'], ['EAST'], ['NORTH'], ['HARVEST'], ['WEST'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH']] for day 24 and hour 17
+[['WATER'], ['WATER'], ['FEED'], ['EAST'], ['WATER'], ['PLANT', 'CARROT'], ['EAST'], ['WATER'], ['EAST'], ['WEST'], ['WEST'], ['COLLECT_FERTILIZER']] for day 24 and hour 18
+FOR 24 and 19 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['EAST'], ['EAST'], ['CARE'], ['NORTH'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['WEST']] for day 24 and hour 19
+[['EAST'], ['EAST'], ['NORTH'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['PLANT', 'TOMATO']] for day 24 and hour 20
+[['FEED'], ['EAST'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['PLANT', 'TOMATO']] for day 24 and hour 21
+FOR 24 and 22 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['EAST'], ['NORTH'], ['CARE'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['PLANT', 'CARROT'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO']] for day 24 and hour 22
+[['WATER'], ['NORTH'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['PLANT', 'CARROT'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO']] for day 24 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 25 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 10], ['PICKUP', 'WHEAT', 10], ['PICKUP', 'WHEAT', 10], ['PICKUP', 'WHEAT', 10], ['PICKUP', 'WHEAT', 10]] for day 25 and hour 1
+FOR 25 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 25 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 25 and 2 for 8, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['WATER'], ['EAST'], ['CARE'], ['WATER'], ['WATER'], ['WEST'], ['CARE'], ['WATER'], ['WATER'], ['NORTH']] for day 25 and hour 2
+[['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['SOUTH'], ['WEST'], ['WEST'], ['NORTH'], ['SOUTH'], ['NORTH']] for day 25 and hour 3
+[['WATER'], ['WATER'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['HARVEST'], ['WATER'], ['WATER'], ['WATER']] for day 25 and hour 4
+[['WEST'], ['EAST'], ['WEST'], ['HARVEST'], ['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH'], ['EAST'], ['WEST'], ['NORTH']] for day 25 and hour 5
+[['FEED'], ['FEED'], ['FEED'], ['PLANT', 'CARROT'], ['FEED'], ['WATER'], ['WATER'], ['FEED'], ['EAST'], ['WATER'], ['SOUTH'], ['WATER']] for day 25 and hour 6
+FOR 25 and 7 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 25 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 25 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+FOR 25 and 7 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['CARE'], ['CARE'], ['WATER'], ['CARE'], ['EAST'], ['WEST'], ['FEED'], ['HARVEST'], ['HARVEST'], ['WEST'], ['EAST']] for day 25 and hour 7
+[['SOUTH'], ['NORTH'], ['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WEST'], ['WEST'], ['NORTH'], ['PLANT', 'TOMATO'], ['NORTH'], ['WATER']] for day 25 and hour 8
+[['FEED'], ['FEED'], ['FEED'], ['WATER'], ['WATER'], ['FEED'], ['HARVEST'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['SOUTH']] for day 25 and hour 9
+FOR 25 and 10 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 25 and 10 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 1, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 25 and 10 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 6}
+[['CARE'], ['CARE'], ['CARE'], ['NORTH'], ['SOUTH'], ['NORTH'], ['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['NORTH'], ['EAST']] for day 25 and hour 10
+[['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['DIG'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['NORTH']] for day 25 and hour 11
+[['SOUTH'], ['FEED'], ['WEST'], ['WATER'], ['PLANT', 'CARROT'], ['NORTH'], ['WEST'], ['NORTH'], ['EAST'], ['WATER'], ['WEST'], ['NORTH']] for day 25 and hour 12
+FOR 25 and 13 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['SOUTH'], ['CARE'], ['WATER'], ['NORTH'], ['WATER'], ['DIG'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['WATER'], ['NORTH']] for day 25 and hour 13
+[['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['EAST'], ['PLANT', 'CARROT'], ['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['EAST'], ['SOUTH']] for day 25 and hour 14
+[['FEED'], ['NORTH'], ['WEST'], ['EAST'], ['NORTH'], ['WATER'], ['WEST'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH']] for day 25 and hour 15
+FOR 25 and 16 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['WEST'], ['WATER'], ['EAST'], ['EAST'], ['WEST'], ['WATER'], ['EAST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH']] for day 25 and hour 16
+[['COLLECT_FERTILIZER'], ['HARVEST'], ['NORTH'], ['WATER'], ['NORTH'], ['EAST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['EAST'], ['SOUTH'], ['EAST'], ['SOUTH']] for day 25 and hour 17
+[['EAST'], ['PLANT', 'CARROT'], ['EAST'], ['HARVEST'], ['NORTH'], ['WEST'], ['DIG'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['SOUTH']] for day 25 and hour 18
+[['COLLECT_FERTILIZER'], ['WATER'], ['NORTH'], ['PLANT', 'CARROT'], ['DIG'], ['WATER'], ['EAST'], ['NORTH'], ['NORTH'], ['EAST'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER']] for day 25 and hour 19
+[['NORTH'], ['WEST'], ['NORTH'], ['WATER'], ['EAST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST']] for day 25 and hour 20
+[['NORTH'], ['HARVEST'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['EAST'], ['SOUTH'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH']] for day 25 and hour 21
+[['NORTH'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['NORTH'], ['EAST']] for day 25 and hour 22
+[['NORTH'], ['WEST'], ['COLLECT_FERTILIZER'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST'], ['PLANT', 'CARROT'], ['NORTH'], ['PLANT', 'TOMATO']] for day 25 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 26 and hour 0
+[['HARVEST'], ['WATER'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['WEST'], ['WATER'], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3], ['PICKUP', 'WHEAT', 3]] for day 26 and hour 1
+[['FEED'], ['WEST'], ['WATER'], ['WEST'], ['NORTH'], ['EAST'], ['WATER'], ['SOUTH'], ['NORTH'], ['EAST'], ['NORTH'], ['WATER']] for day 26 and hour 2
+FOR 26 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 26 and 3 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['CARE'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['WATER'], ['NORTH'], ['WEST'], ['PLANT', 'CARROT'], ['EAST'], ['WATER'], ['HARVEST']] for day 26 and hour 3
+[['WEST'], ['NORTH'], ['WATER'], ['WATER'], ['SOUTH'], ['EAST'], ['SOUTH'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH'], ['SOUTH']] for day 26 and hour 4
+[['HARVEST'], ['NORTH'], ['WEST'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['NORTH']] for day 26 and hour 5
+[['FEED'], ['WATER'], ['FEED'], ['WATER'], ['FEED'], ['FEED'], ['SOUTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['SOUTH']] for day 26 and hour 6
+FOR 26 and 7 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 26 and 7 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 7}
+[['CARE'], ['WEST'], ['CARE'], ['WEST'], ['FEED'], ['FEED'], ['WEST'], ['NORTH'], ['HARVEST'], ['WATER'], ['WATER'], ['NORTH']] for day 26 and hour 7
+[['NORTH'], ['FEED'], ['SOUTH'], ['WEST'], ['NORTH'], ['FEED'], ['NORTH'], ['EAST'], ['PLANT', 'CARROT'], ['NORTH'], ['WEST'], ['EAST']] for day 26 and hour 8
+[['FEED'], ['FEED'], ['FEED'], ['FEED'], ['EAST'], ['FEED'], ['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['WATER'], ['NORTH']] for day 26 and hour 9
+FOR 26 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 26 and 10 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 7}
+FOR 26 and 10 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['FEED'], ['CARE'], ['CARE'], ['HARVEST'], ['FEED'], ['WATER'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WEST'], ['EAST']] for day 26 and hour 10
+[['NORTH'], ['NORTH'], ['EAST'], ['NORTH'], ['PLANT', 'CARROT'], ['NORTH'], ['NORTH'], ['SOUTH'], ['EAST'], ['EAST'], ['WATER'], ['EAST']] for day 26 and hour 11
+[['FEED'], ['EAST'], ['NORTH'], ['WATER'], ['WATER'], ['NORTH'], ['NORTH'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH'], ['EAST']] for day 26 and hour 12
+FOR 26 and 13 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 26 and 13 for 10, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['EAST'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH'], ['EAST'], ['WATER'], ['WATER'], ['CARE'], ['WATER']] for day 26 and hour 13
+[['EAST'], ['HARVEST'], ['NORTH'], ['NORTH'], ['EAST'], ['HARVEST'], ['COLLECT_FERTILIZER'], ['WATER'], ['EAST'], ['SOUTH'], ['SOUTH'], ['HARVEST']] for day 26 and hour 14
+[['EAST'], ['PLANT', 'CARROT'], ['EAST'], ['EAST'], ['SOUTH'], ['EAST'], ['EAST'], ['NORTH'], ['WATER'], ['WEST'], ['SOUTH'], ['WEST']] for day 26 and hour 15
+[['EAST'], ['WATER'], ['NORTH'], ['HARVEST'], ['EAST'], ['HARVEST'], ['NORTH'], ['HARVEST'], ['HARVEST'], ['WEST'], ['COLLECT_FERTILIZER'], ['WEST']] for day 26 and hour 16
+[['EAST'], ['SOUTH'], ['EAST'], ['HARVEST'], ['WEST'], ['PLANT', 'CARROT'], ['SOUTH'], ['PLANT', 'TOMATO'], ['PLANT', 'TOMATO'], ['SOUTH'], ['SOUTH'], ['WEST']] for day 26 and hour 17
+[['FEED'], ['EAST'], ['FEED'], ['HARVEST'], ['EAST'], ['WATER'], ['EAST'], ['WATER'], ['WATER'], ['NORTH'], ['SOUTH'], ['WEST']] for day 26 and hour 18
+FOR 26 and 19 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+FOR 26 and 19 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['SOUTH'], ['CARE'], ['HARVEST'], ['NORTH'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['NORTH']] for day 26 and hour 19
+[['SOUTH'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['NORTH'], ['COLLECT_FERTILIZER'], ['PLANT', 'CARROT'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['NORTH']] for day 26 and hour 20
+[['FEED'], ['EAST'], ['WEST'], ['COLLECT_FERTILIZER'], ['WEST'], ['WEST'], ['SOUTH'], ['WEST'], ['EAST'], ['NORTH'], ['PLANT', 'CARROT'], ['NORTH']] for day 26 and hour 21
+[['SOUTH'], ['NORTH'], ['WEST'], ['NORTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['EAST'], ['NORTH'], ['NORTH'], ['PLANT', 'CARROT'], ['NORTH']] for day 26 and hour 22
+[['EAST'], ['CARE'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH'], ['EAST'], ['PLANT', 'CARROT'], ['NORTH'], ['PLANT', 'CARROT'], ['PLANT', 'TOMATO']] for day 26 and hour 23
+[['PICKUP', 'WHEAT', 10]] for day 27 and hour 0
+[['FEED'], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8], ['PICKUP', 'WHEAT', 8]] for day 27 and hour 1
+FOR 27 and 2 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 27 and 2 for 4, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 27 and 2 for 8, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['WATER'], ['WATER'], ['EAST'], ['CARE'], ['WATER'], ['WATER'], ['NORTH'], ['CARE'], ['WATER'], ['WATER'], ['NORTH']] for day 27 and hour 2
+[['NORTH'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['NORTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['WEST']] for day 27 and hour 3
+[['WATER'], ['WATER'], ['NORTH'], ['WATER'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['SOUTH'], ['EAST'], ['WATER'], ['EAST']] for day 27 and hour 4
+[['WEST'], ['EAST'], ['EAST'], ['HARVEST'], ['NORTH'], ['EAST'], ['WEST'], ['HARVEST'], ['WEST'], ['WEST'], ['WEST'], ['WEST']] for day 27 and hour 5
+[['FEED'], ['FEED'], ['EAST'], ['PLANT', 'CARROT'], ['WATER'], ['WATER'], ['HARVEST'], ['FEED'], ['SOUTH'], ['SOUTH'], ['WATER'], ['NORTH']] for day 27 and hour 6
+FOR 27 and 7 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 27 and 7 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['CARE'], ['EAST'], ['WATER'], ['WEST'], ['NORTH'], ['FEED'], ['FEED'], ['WEST'], ['WEST'], ['NORTH'], ['WEST']] for day 27 and hour 7
+[['SOUTH'], ['NORTH'], ['NORTH'], ['WEST'], ['HARVEST'], ['WATER'], ['SOUTH'], ['WEST'], ['EAST'], ['HARVEST'], ['WATER'], ['WEST']] for day 27 and hour 8
+[['FEED'], ['FEED'], ['HARVEST'], ['NORTH'], ['WEST'], ['NORTH'], ['NORTH'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['WATER']] for day 27 and hour 9
+FOR 27 and 10 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 27 and 10 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['CARE'], ['FEED'], ['WEST'], ['WATER'], ['WATER'], ['FEED'], ['SOUTH'], ['FEED'], ['HARVEST'], ['HARVEST'], ['NORTH']] for day 27 and hour 10
+FOR 27 and 11 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 12, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['NORTH'], ['NORTH'], ['CARE'], ['SOUTH'], ['HARVEST'], ['NORTH'], ['SOUTH'], ['WATER'], ['WEST'], ['HARVEST'], ['WEST'], ['SOUTH']] for day 27 and hour 11
+[['NORTH'], ['NORTH'], ['NORTH'], ['SOUTH'], ['PLANT', 'CARROT'], ['WATER'], ['FEED'], ['SOUTH'], ['WEST'], ['HARVEST'], ['WATER'], ['WEST']] for day 27 and hour 12
+[['FEED'], ['WATER'], ['WATER'], ['SOUTH'], ['WATER'], ['HARVEST'], ['FEED'], ['FEED'], ['WATER'], ['HARVEST'], ['SOUTH'], ['NORTH']] for day 27 and hour 13
+FOR 27 and 14 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['NORTH'], ['NORTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH'], ['NORTH'], ['HARVEST'], ['WATER'], ['DIG']] for day 27 and hour 14
+[['SOUTH'], ['WATER'], ['WATER'], ['SOUTH'], ['PLANT', 'CARROT'], ['NORTH'], ['FEED'], ['WEST'], ['WATER'], ['HARVEST'], ['SOUTH'], ['SOUTH']] for day 27 and hour 15
+[['SOUTH'], ['HARVEST'], ['EAST'], ['FEED'], ['WATER'], ['WEST'], ['FEED'], ['NORTH'], ['WEST'], ['HARVEST'], ['WATER'], ['SOUTH']] for day 27 and hour 16
+FOR 27 and 17 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['SOUTH'], ['PLANT', 'CARROT'], ['WATER'], ['CARE'], ['SOUTH'], ['PLANT', 'CARROT'], ['NORTH'], ['WEST'], ['WATER'], ['HARVEST'], ['SOUTH'], ['EAST']] for day 27 and hour 17
+[['SOUTH'], ['WATER'], ['HARVEST'], ['WEST'], ['WEST'], ['WATER'], ['HARVEST'], ['WATER'], ['EAST'], ['HARVEST'], ['EAST'], ['EAST']] for day 27 and hour 18
+[['FEED'], ['SOUTH'], ['PLANT', 'CARROT'], ['FEED'], ['EAST'], ['SOUTH'], ['HARVEST'], ['EAST'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 27 and hour 19
+FOR 27 and 20 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 27 and 20 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 3}
+[['CARE'], ['NORTH'], ['SOUTH'], ['CARE'], ['SOUTH'], ['SOUTH'], ['HARVEST'], ['EAST'], ['SOUTH'], ['NORTH'], ['NORTH'], ['COLLECT_FERTILIZER']] for day 27 and hour 20
+[['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['EAST'], ['WEST'], ['EAST'], ['NORTH'], ['COLLECT_FERTILIZER'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['EAST']] for day 27 and hour 21
+[['HARVEST'], ['WATER'], ['NORTH'], ['HARVEST'], ['SOUTH'], ['WEST'], ['COLLECT_FERTILIZER'], ['EAST'], ['EAST'], ['EAST'], ['EAST'], ['EAST']] for day 27 and hour 22
+[['HARVEST'], ['SOUTH'], ['SOUTH'], ['HARVEST'], ['EAST'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['EAST'], ['EAST'], ['SOUTH'], ['NORTH']] for day 27 and hour 23
+[['PICKUP', 'WHEAT', 14]] for day 28 and hour 0
+[['HARVEST'], ['WATER'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1], ['WEST'], ['WATER'], ['PICKUP', 'WHEAT', 1], ['PICKUP', 'WHEAT', 1]] for day 28 and hour 1
+[['FEED'], ['WEST'], ['WATER'], ['WEST'], ['NORTH'], ['EAST'], ['WATER'], ['SOUTH'], ['NORTH'], ['EAST'], ['EAST'], ['WATER']] for day 28 and hour 2
+FOR 28 and 3 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 28 and 3 for 1, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['CARE'], ['HARVEST'], ['SOUTH'], ['NORTH'], ['WATER'], ['SOUTH'], ['SOUTH'], ['WATER'], ['WEST'], ['WATER'], ['NORTH']] for day 28 and hour 3
+[['NORTH'], ['WEST'], ['PLANT', 'CARROT'], ['WATER'], ['FEED'], ['EAST'], ['WATER'], ['WEST'], ['WEST'], ['SOUTH'], ['NORTH'], ['EAST']] for day 28 and hour 4
+[['HARVEST'], ['HARVEST'], ['WATER'], ['WEST'], ['FEED'], ['HARVEST'], ['SOUTH'], ['WATER'], ['HARVEST'], ['WATER'], ['WATER'], ['NORTH']] for day 28 and hour 5
+[['PLANT', 'CARROT'], ['FEED'], ['SOUTH'], ['SOUTH'], ['FEED'], ['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['WEST'], ['NORTH'], ['WATER']] for day 28 and hour 6
+[['WATER'], ['FEED'], ['WEST'], ['FEED'], ['FEED'], ['FEED'], ['WEST'], ['NORTH'], ['NORTH'], ['WATER'], ['WATER'], ['EAST']] for day 28 and hour 7
+FOR 28 and 8 for 3, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['WEST'], ['FEED'], ['FEED'], ['CARE'], ['FEED'], ['FEED'], ['HARVEST'], ['NORTH'], ['WATER'], ['SOUTH'], ['SOUTH'], ['NORTH']] for day 28 and hour 8
+FOR 28 and 9 for 2, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+FOR 28 and 9 for 9, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 19, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['FEED'], ['FEED'], ['CARE'], ['WEST'], ['FEED'], ['FEED'], ['NORTH'], ['EAST'], ['EAST'], ['CARE'], ['EAST'], ['WEST']] for day 28 and hour 9
+FOR 28 and 10 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'COW', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['FEED'], ['SOUTH'], ['NORTH'], ['FEED'], ['FEED'], ['WATER'], ['NORTH'], ['WATER'], ['EAST'], ['EAST'], ['WATER']] for day 28 and hour 10
+[['NORTH'], ['FEED'], ['WEST'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH'], ['EAST'], ['EAST'], ['WEST'], ['WATER'], ['EAST']] for day 28 and hour 11
+[['FEED'], ['FEED'], ['FEED'], ['EAST'], ['EAST'], ['NORTH'], ['WATER'], ['EAST'], ['WATER'], ['NORTH'], ['HARVEST'], ['NORTH']] for day 28 and hour 12
+FOR 28 and 13 for 0, it was cared for beacuse of this block {'kind': 'PASTURE', 'animal': 'SHEEP', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 2}
+[['CARE'], ['FEED'], ['FEED'], ['EAST'], ['HARVEST'], ['FEED'], ['HARVEST'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['NORTH'], ['WATER']] for day 28 and hour 13
+[['SOUTH'], ['EAST'], ['FEED'], ['NORTH'], ['PLANT', 'CARROT'], ['FEED'], ['HARVEST'], ['WEST'], ['EAST'], ['NORTH'], ['WATER'], ['EAST']] for day 28 and hour 14
+[['SOUTH'], ['EAST'], ['FEED'], ['NORTH'], ['WATER'], ['FEED'], ['HARVEST'], ['NORTH'], ['WEST'], ['COLLECT_FERTILIZER'], ['NORTH'], ['WATER']] for day 28 and hour 15
+[['FEED'], ['EAST'], ['FEED'], ['EAST'], ['SOUTH'], ['FEED'], ['HARVEST'], ['EAST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['SOUTH']] for day 28 and hour 16
+FOR 28 and 17 for 0, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+FOR 28 and 17 for 9, it was cared for beacuse of this block {'kind': 'COOP', 'animal': 'GOOSE', 'placed_day': 0, 'yield_units': 0, 'consecutive_unfed': 0, 'fed_today': True, 'cared_today': False, 'fertilizer_available': True, 'pending_care_bonus': 1}
+[['CARE'], ['EAST'], ['FEED'], ['NORTH'], ['WATER'], ['FEED'], ['HARVEST'], ['WEST'], ['EAST'], ['CARE'], ['WEST'], ['WEST']] for day 28 and hour 17
+[['EAST'], ['NORTH'], ['FEED'], ['NORTH'], ['HARVEST'], ['WEST'], ['HARVEST'], ['EAST'], ['WEST'], ['COLLECT_FERTILIZER'], ['WEST'], ['SOUTH']] for day 28 and hour 18
+[['EAST'], ['FEED'], ['FEED'], ['EAST'], ['PLANT', 'CARROT'], ['WEST'], ['HARVEST'], ['NORTH'], ['SOUTH'], ['EAST'], ['SOUTH'], ['SOUTH']] for day 28 and hour 19
+[['EAST'], ['FEED'], ['FEED'], ['FEED'], ['WATER'], ['HARVEST'], ['HARVEST'], ['EAST'], ['WATER'], ['NORTH'], ['WEST'], ['WEST']] for day 28 and hour 20
+[['EAST'], ['FEED'], ['FEED'], ['FEED'], ['EAST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['EAST']] for day 28 and hour 21
+[['FEED'], ['FEED'], ['FEED'], ['FEED'], ['EAST'], ['WEST'], ['EAST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['NORTH'], ['EAST']] for day 28 and hour 22
+[['NORTH'], ['NORTH'], ['FEED'], ['NORTH'], ['SOUTH'], ['SOUTH'], ['COLLECT_FERTILIZER'], ['WEST'], ['COLLECT_FERTILIZER'], ['SOUTH'], ['WEST'], ['EAST']] for day 28 and hour 23
+[['PICKUP', 'WHEAT', 9]] for day 29 and hour 0
+[['WEST'], ['WATER'], ['WATER'], ['NORTH'], ['WEST']] for day 29 and hour 1
+[['HARVEST'], ['HARVEST'], ['WEST'], ['EAST'], ['WEST'], ['SOUTH'], ['WEST'], ['WEST'], ['SOUTH'], ['SOUTH'], ['WEST'], ['NORTH']] for day 29 and hour 2
+[['WEST'], ['DROP'], ['WATER'], ['WATER'], ['WATER'], ['WEST'], ['SOUTH'], ['NORTH'], ['WATER'], ['NORTH'], ['WEST'], ['WATER']] for day 29 and hour 3
+[['HARVEST'], ['HARVEST'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['WEST'], ['HARVEST'], ['NORTH'], ['WEST'], ['SOUTH'], ['WEST'], ['NORTH']] for day 29 and hour 4
+[['PLANT', 'CARROT'], ['HARVEST'], ['PLANT', 'CARROT'], ['PLANT', 'CARROT'], ['WATER'], ['WATER'], ['WEST'], ['NORTH'], ['WEST'], ['SOUTH'], ['WATER'], ['NORTH']] for day 29 and hour 5
+[['WATER'], ['HARVEST'], ['WATER'], ['WATER'], ['HARVEST'], ['HARVEST'], ['HARVEST'], ['WATER'], ['WATER'], ['WEST'], ['HARVEST'], ['NORTH']] for day 29 and hour 6
+[['NORTH'], ['HARVEST'], ['WEST'], ['NORTH'], ['WEST'], ['SOUTH'], ['SOUTH'], ['HARVEST'], ['WEST'], ['WATER'], ['SOUTH'], ['WATER']] for day 29 and hour 7
+[['PLANT', 'CARROT'], ['HARVEST'], ['PLANT', 'CARROT'], ['WATER'], ['WATER'], ['HARVEST'], ['HARVEST'], ['HARVEST'], ['WATER'], ['HARVEST'], ['WATER'], ['HARVEST']] for day 29 and hour 8
+[['WATER'], ['HARVEST'], ['WATER'], ['NORTH'], ['HARVEST'], ['WEST'], ['EAST'], ['HARVEST'], ['NORTH'], ['WEST'], ['WEST'], ['EAST']] for day 29 and hour 9
+[['NORTH'], ['HARVEST'], ['WEST'], ['WATER'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['WEST'], ['WATER'], ['EAST']] for day 29 and hour 10
+[['WATER'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['SOUTH'], ['WEST'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['NORTH'], ['EAST'], ['WEST']] for day 29 and hour 11
+[['HARVEST'], ['HARVEST'], ['WEST'], ['WATER'], ['SOUTH'], ['WATER'], ['HARVEST'], ['HARVEST'], ['WATER'], ['SOUTH'], ['EAST'], ['EAST']] for day 29 and hour 12
+[['PLANT', 'CARROT'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['WEST'], ['SOUTH'], ['HARVEST'], ['HARVEST'], ['NORTH'], ['NORTH'], ['WEST'], ['WEST']] for day 29 and hour 13
+[['WATER'], ['HARVEST'], ['SOUTH'], ['EAST'], ['SOUTH'], ['DIG'], ['HARVEST'], ['HARVEST'], ['EAST'], ['WEST'], ['PASS'], ['PASS']] for day 29 and hour 14
+[['NORTH'], ['HARVEST'], ['HARVEST'], ['WATER'], ['EAST'], ['EAST'], ['NORTH'], ['EAST'], ['PASS'], ['PASS'], ['PASS'], ['PASS']] for day 29 and hour 15
+[['DIG'], ['HARVEST'], ['SOUTH'], ['SOUTH'], ['EAST'], ['NORTH'], ['NORTH'], ['WATER'], ['NORTH'], ['PASS'], ['PASS'], ['PASS']] for day 29 and hour 16
+[['SOUTH'], ['HARVEST'], ['EAST'], ['SOUTH'], ['EAST'], ['NORTH'], ['DROP'], ['EAST'], ['EAST'], ['PASS'], ['PASS'], ['SOUTH']] for day 29 and hour 17
+[['SOUTH'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['EAST'], ['NORTH'], ['NORTH'], ['EAST'], ['WEST'], ['EAST'], ['NORTH'], ['SOUTH']] for day 29 and hour 18
+[['EAST'], ['HARVEST'], ['HARVEST'], ['WEST'], ['HARVEST'], ['EAST'], ['NORTH'], ['NORTH'], ['EAST'], ['EAST'], ['EAST'], ['SOUTH']] for day 29 and hour 19
+[['SOUTH'], ['HARVEST'], ['HARVEST'], ['SOUTH'], ['NORTH'], ['EAST'], ['NORTH'], ['EAST'], ['SOUTH'], ['NORTH'], ['EAST'], ['SOUTH']] for day 29 and hour 20
+[['EAST'], ['HARVEST'], ['HARVEST'], ['WEST'], ['NORTH'], ['EAST'], ['NORTH'], ['HARVEST'], ['SOUTH'], ['EAST'], ['EAST'], ['WEST']] for day 29 and hour 21
+[['NORTH'], ['NORTH'], ['HARVEST'], ['NORTH'], ['NORTH'], ['NORTH'], ['WEST'], ['EAST'], ['EAST'], ['NORTH'], ['NORTH'], ['NORTH']] for day 29 and hour 22
